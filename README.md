@@ -1,48 +1,37 @@
-# Hey, I'm Sravani Dasari 👋
+# Sravani Dasari
 
-Final-year Computer Science student who ships production-grade systems, not tutorials: a real-time bus tracking app running across 20 campus routes, a webhook debugging tool with genuine Redis caching, a semantic search engine over 20,000+ documents and many more. Works full stack — React/React Native front ends, Spring Boot and Node.js back ends, cloud deployment — and picks up whatever a project demands.
+Final-year Computer Science student at Vellore Institute of Technology (Andhra Pradesh), graduating May 2027. I build and ship full-stack and applied-ML systems: medical imaging pipelines, real-time tracking, developer tooling, search and geospatial analytics.
 
----
+Open to software engineering, AI/ML and data roles. Long-term interest in space-tech and research.
 
-## 🛠️ Skills
+[Portfolio](https://portfolio-alpha-lilac-9jfd9q54ul.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/sravani-dasari-8b6ab42ba/) · [Email](mailto:sravanidasari4488@gmail.com)
 
-**Languages & ML:** Java, Python, JavaScript, TypeScript, SQL
-**Frontend:** React.js, React Native, HTML5, CSS3 
-**Backend:** Node.js, Express.js,Spring Boot, RESTful APIs, Flask, FastAPI
-**AI & ML:** FAISS, Transformers, Scikit-learn, Machine Learning, TensorFlow, PyTorch, OpenCV, NumPy, Pandas,
-**Databases & Infra:** PostgreSQL, MongoDB, Redis, Firebase, MySQL, Docker, AWS, WebSockets, Supabase
+## Featured: 3D Brain Tumour Reconstruction and Risk Analysis
 
+[Baselines (2D U-Net, GGMM)](https://github.com/sravanidasari4488/3D_MRI) · Team capstone
 
----
+A pipeline that turns brain MRI (BraTS and de-identified clinical scans) into tumour segmentations and interactive 3D reconstructions. The final model is a 3D SegResNet, chosen over GGMM and 2D U-Net baselines. Segmented tumour volumes are checked against the clinical ellipsoid (ABC/2) estimate. My part: literature survey, preprocessing, model training, post-processing, manual ITK-SNAP correction of predictions on real cases, and deployment. Python, MONAI, PyTorch, SimpleITK.
 
-## Projects
+## Selected work
 
-**VIT-AP Real-Time Transport Management System** — `ReactJS · Node.js · MongoDB · Firebase`  
-Real-time transport tracking system built for VIT-AP's campus shuttle network, funded and adopted by the university. Live bus tracking with Google Maps and Socket.IO, role-based access for students and admins, and JWT-based auth across a React Native app and Node backend on MongoDB. Handled every commit from architecture to deployment.
+| Project | What it does | Stack |
+|---|---|---|
+| [Webhook Debugger](https://github.com/sravanidasari4488/webhook-debugger) | Capture, inspect, replay and mock webhooks in real time. Redis read cache with dual TTLs; per-session STOMP streaming. | Java 17, Spring Boot, PostgreSQL, Redis, WebSockets, Docker |
+| [Campus Bus Tracker](https://github.com/sravanidasari4488/TransportVIT) | Live bus tracking across 20 university routes. Room-based Socket.IO, Haversine arrival detection, custom GPS hardware. University-funded. | React Native, Express, MongoDB, Socket.IO, Arduino |
+| [Last Mile Delivery](https://github.com/sravanidasari4488/LastMileDelivery) | Order, pricing and delivery platform with a zone-based rate engine, Haversine auto-assignment of agents and an audited status history. Hosted on Render. | React, Express, PostgreSQL (raw SQL), JWT |
+| [BondLens](https://github.com/sravanidasari4488/BondLens) | Valuation engine for illiquid Indian corporate bonds: point yield and price with calibrated uncertainty intervals, evaluated as-of with no look-ahead. Reproducible Docker run and Streamlit desk. | Python, Streamlit, Docker, pytest |
+| [OrbitWatch](https://github.com/sravanidasari4488/OrbitWatch) | Predicts satellite passes over your location and scores visibility from 0 to 100 using orbit geometry, cloud cover and illumination. Custom SGP4 implementation validated against the reference library. | Kotlin, Ktor, Jetpack Compose, Room |
+| [IncidentDesk](https://github.com/sravanidasari4488/incident-desk) | Incident tracker with an enforced status workflow, optimistic concurrency (409 on stale updates) and 36 automated tests. | MERN, Vitest, Supertest |
 
-**Webhook Debugger**  — `React . Spring Boot . Java 17 . WebSockets . STOMP / SockJS . PostgreSQL . JPA / Hibernate . Redis . REST APIs . Docker . Railway . Vercel` 
-A developer tool for inspecting and replaying webhook payloads in real time, built with Spring Boot, PostgreSQL, Redis, and WebSockets. Deployed end-to-end on Railway and Vercel, including working through the infrastructure and networking issues that come with running a stateful service across two hosting providers.
+More: [NagarDrishti](https://github.com/sravanidasari4488/sia) (Sentinel-2 geospatial risk analysis) · [Semantic Search System](https://github.com/sravanidasari4488/semantic-search-system) (FAISS, FastAPI) · [Community Issue Tracker](https://github.com/sravanidasari4488/community-issue-tracker) (Next.js, Prisma, Mapbox) · Context-Aware Doc Q&A: [Python version](https://github.com/sravanidasari4488/ContextAwareDoc) and [React version](https://github.com/sravanidasari4488/context-aware-doc)
 
-**Smart Daily Planner App** — `React Native · Node.js · Firebase · Firestore`  
-A React Native task planner that replaces manual date/time entry with natural language: describe a task in plain text and a custom intent-classification and entity-extraction layer pulls out the time, category, and priority automatically.An OpenAI-integrated suggestion engine adds context-aware task recommendations, and the chatbot picks up on mood cues to suggest activities when you're bored or stressed. Built with Expo Router and Clerk auth.
+## Experience
 
-**Community Issue Tracker** — `Next.js . Express . PostgreSQL . Prisma . Mapbox . OpenAI` 
-A civic engagement platform for reporting and tracking local issues, with Mapbox-based location tagging, a trending algorithm to surface high-priority reports, Google OAuth, and OpenAI-powered category suggestions for new reports. Built on Next.js 14, Express, PostgreSQL, and Prisma.
+**Full-Stack Developer Intern, Only Click** (Sep 2025 – Mar 2026). Worked with the founding team on production apps serving 500+ active users: authentication fixes, database work and the admin dashboard. Next.js, Express, PostgreSQL, JWT.
 
-**Semantic Search Engine** — `Python · Transformers · FAISS · FastAPI · Scikit-learn`  
-Search system over roughly 20,000 documents using FAISS for vector indexing and transformer-based embeddings, served through a FastAPI backend. Built to return results by meaning rather than keyword match, with attention to retrieval speed at that document scale.
+## Stack
 
-**RAG Document Q&A Bot** — `React . PDF.js . Gemini API . RAG . Vercel`
-A question-answering tool that lets users upload a PDF and query it directly, using PDF.js for in-browser parsing and the Gemini API for retrieval-augmented generation. Deployed on Vercel with a React frontend.
-
-**Student Performance Prediction (ANN)** — `Python · TensorFlow · Scikit-learn · Pandas`  
-Trained a 3-layer dense neural network on 1,000 student records to predict academic grades. Includes data preprocessing, categorical encoding, feature scaling, and hyperparameter tuning.
-
-**Geospatial Intelligence System** — `Python · Google Earth Engine · Sentinel-2 · REST APIs`  
-Built a geospatial intelligence prototype performing Sentinel-2 land-cover classification in Google Earth Engine, integrated with weather data to derive climate-risk signals. Developed an API-backed web application with an interactive map interface for visualizing classification results and risk indicators.
-
----
-
-## 📬 Get in Touch
-
-- GitHub: [github.com/sravanidasari4488](https://github.com/sravanidasari4488)
+**Languages:** Java, Python, TypeScript, JavaScript, Kotlin, SQL
+**Web and mobile:** React, Next.js, React Native, Spring Boot, Node.js, FastAPI
+**Data and ML:** PostgreSQL, MongoDB, Redis, PyTorch, MONAI, FAISS, Google Earth Engine
+**Cloud:** AWS Certified Cloud Practitioner · Docker · Render · Railway · Vercel
